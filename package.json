@@ -1,0 +1,10 @@
+{
+  "name": "mcp-test-repo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:v11": "node scripts/dev.js --v11",
+    "dev:v12": "node scripts/dev.js --v12"
+  }
+}

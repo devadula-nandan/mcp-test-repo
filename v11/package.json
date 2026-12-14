@@ -1,0 +1,10 @@
+{
+  "name": "carbon-v11-packages",
+  "private": true,
+  "scripts": {
+    "dev": "node ../scripts/dev.js --v11",
+    "dev:react": "npm --prefix carbon-react run dev -- --port 5171",
+    "dev:wc": "npm --prefix carbon-wc run dev -- --port 5172",
+    "dev:html": "npm --prefix carbon-html run dev -- --port 5173"
+  }
+}

@@ -1,0 +1,17 @@
+@use "@carbon/styles/scss/theme";
+@use "@carbon/element-styles/scss/elements/body";
+@use "@carbon/element-styles/scss/elements/label";
+@use "@carbon/element-styles/scss/elements/select";
+@use "@carbon/element-styles/scss/elements/button";
+
+:root {
+  @include theme.theme;
+}
+
+@include body.styles;
+@include label.styles;
+@include select.styles;
+
+@include button.styles((
+  kind: "primary",
+));

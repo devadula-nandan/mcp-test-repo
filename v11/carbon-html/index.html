@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carbon HTML with Element Styles</title>
+    <link rel="stylesheet" href="./styles.scss" />
+  </head>
+  <body>
+    <main style="padding: 2rem">
+      <div style="margin-bottom: 2rem; max-width: 320px">
+        <label>
+          Switch Example
+          <select
+            id="example-switcher"
+            onchange="if (this.value) window.location.href = this.value;"
+          >
+            <optgroup label="Carbon v11">
+              <option value="http://localhost:5171">
+                v11 React (port 5171)
+              </option>
+              <option value="http://localhost:5172">
+                v11 Web Components (port 5172)
+              </option>
+              <option value="http://localhost:5173" selected>
+                v11 Plain HTML (port 5173)
+              </option>
+            </optgroup>
+            <optgroup label="Carbon v12">
+              <option value="http://localhost:5181">
+                v12 React (port 5181)
+              </option>
+              <option value="http://localhost:5182">
+                v12 Web Components (port 5182)
+              </option>
+              <option value="http://localhost:5183">
+                v12 Angular (port 5183)
+              </option>
+            </optgroup>
+          </select>
+        </label>
+      </div>
+
+      <button id="test-button" type="button">Button</button>
+    </main>
+    <script type="module">
+      document
+        .getElementById("test-button")
+        .addEventListener("click", () =>
+          alert("Carbon Element Styles HTML works"),
+        );
+    </script>
+  </body>
+</html>

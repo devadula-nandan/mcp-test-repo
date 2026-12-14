@@ -1,0 +1,16 @@
+{
+  "name": "carbon-html-test",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.3"
+  },
+  "dependencies": {
+    "@carbon/element-styles": "^0.4.10",
+    "sass": "^1.109.0"
+  }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carbon Web Components v11</title>
+  </head>
+  <body>
+    <main style="padding: 2rem">
+      <div style="margin-bottom: 2rem; max-width: 320px;">
+        <cds-select
+          id="example-switcher"
+          label-text="Switch Example"
+          value="http://localhost:5172"
+        >
+          <cds-select-item-group label="Carbon v11">
+            <cds-select-item value="http://localhost:5171">v11 React (port 5171)</cds-select-item>
+            <cds-select-item value="http://localhost:5172">v11 Web Components (port 5172)</cds-select-item>
+            <cds-select-item value="http://localhost:5173">v11 Plain HTML (port 5173)</cds-select-item>
+          </cds-select-item-group>
+          <cds-select-item-group label="Carbon v12">
+            <cds-select-item value="http://localhost:5181">v12 React (port 5181)</cds-select-item>
+            <cds-select-item value="http://localhost:5182">v12 Web Components (port 5182)</cds-select-item>
+            <cds-select-item value="http://localhost:5183">v12 Angular (port 5183)</cds-select-item>
+          </cds-select-item-group>
+        </cds-select>
+      </div>
+
+      <cds-button id="test-button">Button</cds-button>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
