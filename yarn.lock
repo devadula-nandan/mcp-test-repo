@@ -3486,9 +3486,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"carbon-angular-test@workspace:v12/carbon-angular":
+"carbon-angular-v12@workspace:v12/carbon-angular":
   version: 0.0.0-use.local
-  resolution: "carbon-angular-test@workspace:v12/carbon-angular"
+  resolution: "carbon-angular-v12@workspace:v12/carbon-angular"
   dependencies:
     "@angular/build": "npm:^21.0.0"
     "@angular/cli": "npm:^21.0.0"
@@ -3506,27 +3506,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"carbon-html-test@workspace:v11/carbon-html":
+"carbon-html-v11@workspace:v11/carbon-html":
   version: 0.0.0-use.local
-  resolution: "carbon-html-test@workspace:v11/carbon-html"
+  resolution: "carbon-html-v11@workspace:v11/carbon-html"
   dependencies:
     "@carbon/element-styles": "npm:^0.4.10"
     sass: "npm:^1.77.0"
     vite: "npm:^5.4.0"
-  languageName: unknown
-  linkType: soft
-
-"carbon-react-test@workspace:v12/carbon-react":
-  version: 0.0.0-use.local
-  resolution: "carbon-react-test@workspace:v12/carbon-react"
-  dependencies:
-    "@carbon/react": "npm:^2.0.0-beta.0"
-    "@carbon/styles": "npm:^2.0.0-beta.0"
-    "@vitejs/plugin-react": "npm:^5.0.0"
-    react: "npm:^19.0.0"
-    react-dom: "npm:^19.0.0"
-    sass: "npm:^1.89.0"
-    vite: "npm:^7.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3544,6 +3530,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"carbon-react-v12@workspace:v12/carbon-react":
+  version: 0.0.0-use.local
+  resolution: "carbon-react-v12@workspace:v12/carbon-react"
+  dependencies:
+    "@carbon/react": "npm:^2.0.0-beta.0"
+    "@carbon/styles": "npm:^2.0.0-beta.0"
+    "@vitejs/plugin-react": "npm:^5.0.0"
+    react: "npm:^19.0.0"
+    react-dom: "npm:^19.0.0"
+    sass: "npm:^1.89.0"
+    vite: "npm:^7.0.0"
+  languageName: unknown
+  linkType: soft
+
 "carbon-v11-packages@workspace:v11":
   version: 0.0.0-use.local
   resolution: "carbon-v11-packages@workspace:v11"
@@ -3556,17 +3556,6 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"carbon-wc-test@workspace:v12/carbon-wc":
-  version: 0.0.0-use.local
-  resolution: "carbon-wc-test@workspace:v12/carbon-wc"
-  dependencies:
-    "@carbon/styles": "npm:^2.0.0-beta.0"
-    "@carbon/web-components": "npm:^3.0.0-beta.0"
-    sass: "npm:^1.89.0"
-    vite: "npm:^7.0.0"
-  languageName: unknown
-  linkType: soft
-
 "carbon-wc-v11@workspace:v11/carbon-wc":
   version: 0.0.0-use.local
   resolution: "carbon-wc-v11@workspace:v11/carbon-wc"
@@ -3575,6 +3564,17 @@ __metadata:
     "@carbon/web-components": "npm:^2.20.0"
     sass: "npm:^1.77.0"
     vite: "npm:^5.4.0"
+  languageName: unknown
+  linkType: soft
+
+"carbon-wc-v12@workspace:v12/carbon-wc":
+  version: 0.0.0-use.local
+  resolution: "carbon-wc-v12@workspace:v12/carbon-wc"
+  dependencies:
+    "@carbon/styles": "npm:^2.0.0-beta.0"
+    "@carbon/web-components": "npm:^3.0.0-beta.0"
+    sass: "npm:^1.89.0"
+    vite: "npm:^7.0.0"
   languageName: unknown
   linkType: soft
 

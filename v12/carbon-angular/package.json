@@ -1,5 +1,5 @@
 {
-  "name": "carbon-angular-test",
+  "name": "carbon-angular-v12",
   "private": true,
   "scripts": {
     "dev": "ng serve",

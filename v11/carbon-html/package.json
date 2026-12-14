@@ -1,5 +1,5 @@
 {
-  "name": "carbon-html-test",
+  "name": "carbon-html-v11",
   "private": true,
   "scripts": {
     "dev": "vite",
