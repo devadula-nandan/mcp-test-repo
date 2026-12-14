@@ -2,6 +2,12 @@
   "name": "mcp-test-repo",
   "private": true,
   "type": "module",
+  "workspaces": [
+    "v11",
+    "v11/*",
+    "v12",
+    "v12/*"
+  ],
   "scripts": {
     "dev": "node scripts/dev.js",
     "dev:v11": "node scripts/dev.js --v11",

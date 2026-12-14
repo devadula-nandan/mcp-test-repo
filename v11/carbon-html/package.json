@@ -7,10 +7,10 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^8.4.3"
+    "sass": "^1.77.0",
+    "vite": "^5.4.0"
   },
   "dependencies": {
-    "@carbon/element-styles": "^0.4.10",
-    "sass": "^1.109.0"
+    "@carbon/element-styles": "^0.4.10"
   }
 }
